@@ -1,0 +1,40 @@
+body {
+    background-color: black;
+    color: aquamarine;
+    font-family: 'Times New Roman', Times, serif;
+}
+
+h1 {
+    color: chartreuse;
+}
+
+a {
+    color: silver;
+}
+
+a:hover {
+    color: rgb(3, 171, 17);
+}
+
+ul>li {
+    font-weight: bold;
+}
+
+h1+p {
+    background-color: blueviolet;
+    padding: 10px;
+    border-radius: 5px;
+}
+
+ul li:hover {
+    color: cyan;
+}
+
+ul li:nth-child(3) {
+    background-color: blue;
+}
+
+p::first-letter {
+    font-size: 200%;
+    color: yellowgreen;
+}
